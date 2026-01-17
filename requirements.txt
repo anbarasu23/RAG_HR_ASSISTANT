@@ -1,4 +1,9 @@
 pypdf
 openai
 pinecone
-dotenv
+python-dotenv
+fastapi
+uvicorn
+requests
+streamlit
+pydantic
